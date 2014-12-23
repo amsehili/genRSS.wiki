@@ -11,12 +11,12 @@ Place tinyHttpServer.py in directory and run:
 
     $ python tinyHttpServer.py
 
-The server will be listening on port 8080. Go to a web browser and type http://localhost:8080/
+The server will be listening on port 8080. Go to a web browser and type: http://localhost:8080/
 You should get a web page with a link to tinyHttpServer.py.
 
-Place the media directory (contains fake media files) in the same directory as tinyHttpServer.py and refresh the web page. You should know see and navigate the media folder.
+Place the media directory (contains fake media files) in the same directory as tinyHttpServer.py and refresh the web page. You should now see and be able to browse the media folder.
 
-No place genRSS into the same directory and try the following examples:
+Now place genRSS.py into the same directory and try the following examples:
 
 ### Examples:
 
@@ -38,7 +38,7 @@ feed-1.rss should now be visible on the web page. You can visit it or open it wi
 
 ### Access your poscast from another machine/device:
 
-localhost:8080 is you host name and your http server port. This pair is append automatically used by genRSS for the items in the generated podcast. Alternatively, you can use your machine's IP address instead of localhost. This is particularly useful if you want to access your podcast from another machine or mobile device the share the same network.
+localhost:8080 are you host name and your http server port respectively. This pair is automatically used by genRSS.py as prefix for the items in the generated podcast. Alternatively, you can use your machine's IP address instead of localhost. This is particularly useful if you want to access your podcast from another machine or a mobile device that share the same network.
 
 **Example:**
 
