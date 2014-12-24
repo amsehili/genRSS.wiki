@@ -22,18 +22,18 @@ Now place genRSS.py into the same directory and try the following examples:
 
 **_Generate a podcast from media files in "media"_**
 
-    python genRSS.py -d test/media --host localhost:8080 --title "My Podcast" --description "My Podcast Description"  -o feed-1.rss
+    python genRSS.py -d test/media --host localhost:8080 --title "My Podcast" --description "My Podcast Description"  -o test/feed-1.rss
 
 feed-1.rss should now be visible on the web page. You can visit it or open it with a podcast reader.
 
 
 **_Generate a podcast from media files in "media" and its subdirectories_**
 
-    python genRSS.py --recursive -d test/media --host localhost:8080 --title "My Podcast" --description "My Podcast Description" -o feed-1.rss
+    python genRSS.py --recursive -d test/media --host localhost:8080 --title "My Podcast" --description "My Podcast Description" -o test/feed-1.rss
 
 **_Generate a podcast from MP3 and OGG files in "media" and its subdirectories_**
 
-    python genRSS.py -e "mp3,ogg" -d test/media --host localhost:8080 --title "My Podcast" --description "My Podcast Description" --recursive -o feed-1.rss
+    python genRSS.py -e "mp3,ogg" -d test/media --host localhost:8080 --title "My Podcast" --description "My Podcast Description" --recursive -o test/feed-1.rss
 
 
 ### Access your poscast from another machine/device:
@@ -42,4 +42,4 @@ localhost:8080 are you host name and your http server port respectively. This pa
 
 **Example:**
 
-    python genRSS.py -e "mp3,ogg" -d test/media --host 192.168.1.5:8080 --title "My Podcast" --description "My Podcast Description" --recursive -o feed-1.rss
+    python genRSS.py -e "mp3,ogg" -d test/media --host 192.168.1.5:8080 --title "My Podcast" --description "My Podcast Description" --recursive -o test/feed-1.rss
